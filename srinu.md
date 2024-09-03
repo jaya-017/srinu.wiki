@@ -1,4 +1,4 @@
-Welcome to the srinu wiki!
+### Welcome to the srinu wiki!
 
 Here's a C program that attempts to divide two numbers but contains a bug:
 
